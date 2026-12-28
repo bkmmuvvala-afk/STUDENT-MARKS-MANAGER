@@ -1,0 +1,16 @@
+{
+    "Y26CSM001": {
+        "name": "BALA M",
+        "marks": [
+            45.0,
+            76.0,
+            99.0,
+            87.0,
+            23.0
+        ],
+        "total": 330.0,
+        "percentage": 66.0,
+        "grade": "C",
+        "status": "Pass"
+    }
+}
